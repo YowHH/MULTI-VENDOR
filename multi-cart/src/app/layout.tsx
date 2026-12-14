@@ -1,7 +1,6 @@
 import type { Metadata } from "next";
 import "./globals.css";
-
-
+import { Geist } from "next/font/google";
 
 export const metadata: Metadata = {
   title: "MultiCart",
@@ -11,8 +10,7 @@ export const metadata: Metadata = {
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
     <html
-      lang="en"
-    >
+      lang="en">
       <body>{children}</body>
     </html>
   );
